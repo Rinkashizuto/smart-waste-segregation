@@ -1,2 +1,4 @@
 # smart-waste-segregation
 Solar-powered IoT smart waste segregation system that uses a CNN to identify paper, aluminum cans, and plastic bottles, with rewards and monitoring for students at Mindanao State University.
+
+Smart Waste Segregation is an ITE191 capstone prototype for Mindanao State University – Main Campus. The system uses a camera and a small convolutional neural network (CNN) to classify disposed items as paper, aluminum cans, or plastic bottles. Accepted items are logged against a signed QR student ID, which supports a reward system and campus-level monitoring. Anything outside the allowed list keeps the lid closed and is logged. The prototype runs on an ESP32 or Raspberry Pi, powered by solar with at least 8 hours of battery backup, and includes offline data buffering for when the network is unavailable.
